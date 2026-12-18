@@ -1,5 +1,10 @@
 # rustium-pdf
 
+[![crates.io](https://img.shields.io/crates/v/rustium-pdf.svg)](https://crates.io/crates/rustium-pdf)
+[![docs.rs](https://img.shields.io/docsrs/rustium-pdf)](https://docs.rs/rustium-pdf)
+[![CI](https://github.com/pgarrett-scripps/rustium-pdf/actions/workflows/ci.yml/badge.svg)](https://github.com/pgarrett-scripps/rustium-pdf/actions/workflows/ci.yml)
+[![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license)
+
 Pure-Rust extraction of PDF page primitives — glyphs with geometry, vector paths, images — plus
 page rendering.
 
